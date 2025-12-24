@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    html , body{
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: rgb(0, 0, 0);
+    }
+     .b1{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: rgb(218, 214, 16);
+        box-shadow: 0px 0px 30px rgb(223, 208, 6);
+        position: absolute;
+        left: 300px;
+        top: 70px;
+        animation: k 3s infinite ease-out;
+     }
+     .b2{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: rgb(184, 16, 218);
+        box-shadow: 0px 0px 30px rgb(223, 6, 223);
+        position: absolute;
+        left: 400px;
+        top: 70px;
+        animation: u 3s infinite  0.5s ease-out;
+     }
+    
+     .b3{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: chocolate;
+        box-shadow: 0px 0px 30px chocolate;
+        position: absolute;
+        left: 500px;
+        top: 70px;
+        animation: r 3s infinite 1s ease-out;
+     }
+     .b4{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: rgb(9, 219, 219);
+        box-shadow: 0px 0px 30px rgb(7, 215, 223);
+        position: absolute;
+        left: 600px;
+        top: 70px;
+        animation: b 3s infinite 1.5s ease-out;
+     }
+     .b5{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: rgb(223, 14, 14);
+        box-shadow: 0px 0px 30px rgb(209, 6, 6);
+        position: absolute;
+        left: 700px;
+        top: 70px;
+        animation: a 3s infinite 2s ease-out;
+     }
+     .l1{
+        height: 20px;
+        width: 700px;
+        background-image: linear-gradient(-45deg , rgb(224, 14, 14) , rgb(185, 109, 9) , rgb(228, 17, 217) , rgb(221, 200, 8)
+        );
+        box-shadow: 0px 0px 15px rgb(196, 192, 0);
+        position: relative;
+        left: 180px;
+        top: 450px;
+     }
+     @keyframes k{
+        0%{
+            top:70px;
+        }
+        50%{
+             top:390px;
+        }
+        100%{
+            top:70px;
+        }
+       
+     }
+     @keyframes u{
+        0%{
+            top:70px;
+        }
+        50%{
+             top:390px;
+        }
+        100%{
+            top:70px;
+        }
+       
+     }
+     @keyframes r{
+        0%{
+            top:70px;
+        }
+        50%{
+             top:390px;
+        }
+        100%{
+            top:70px;
+        }
+       
+     }
+     @keyframes b{
+        0%{
+            top:70px;
+        }
+        50%{
+             top:390px;
+        }
+        100%{
+            top:70px;
+        }
+       
+     }
+     @keyframes a{
+        0%{
+            top:70px;
+        }
+        50%{
+             top:390px;
+        }
+        100%{
+            top:70px;
+        }
+       
+     }
